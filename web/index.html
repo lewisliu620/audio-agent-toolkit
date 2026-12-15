@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>aatk — local audio agent toolkit</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header>
+    <h1>aatk <span>audio-agent-toolkit v0.1</span></h1>
+    <p class="sub">Local audio processing for AI agents. Upload a file, inspect loudness,
+       crop a selection, normalize loudness, download the result. Everything runs on this machine.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <label class="drop" id="dropzone">
+        <input type="file" id="file-input" accept="audio/*,video/*" hidden>
+        <span id="drop-label">Choose an audio or video file, or drag it here</span>
+      </label>
+    </section>
+
+    <section class="card" id="meta-card" hidden>
+      <h2>Probe</h2>
+      <table id="meta-table"></table>
+    </section>
+
+    <section class="card" id="wave-card" hidden>
+      <h2>Waveform <span class="hint">drag on the canvas to select a range</span></h2>
+      <canvas id="wave" width="900" height="180"></canvas>
+      <div class="controls">
+        <button id="btn-trim" disabled>Trim selection</button>
+        <button id="btn-normalize" disabled>Normalize to −16 LUFS</button>
+        <span id="selection-label">no selection</span>
+      </div>
+    </section>
+
+    <section class="card" id="result-card" hidden>
+      <h2>Result</h2>
+      <div id="result-body"></div>
+    </section>
+
+    <section class="card note">
+      <p>v0.1 scope: probe, trim, concat, normalize, extract, waveform, split-silence.
+         This UI is not a multitrack editor — see <code>docs/ARCHITECTURE.md</code> for the planned desktop roadmap.</p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

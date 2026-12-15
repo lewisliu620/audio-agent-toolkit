@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-agent-toolkit"
+version = "0.1.0"
+description = "Agent-native local audio processing core: probe, trim, concat, normalize, extract, waveform, split-silence, with a unified JSON contract."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+aatk = "audio_agent_toolkit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/lewisliu620/audio-agent-toolkit"
+Repository = "https://github.com/lewisliu620/audio-agent-toolkit"
+Issues = "https://github.com/lewisliu620/audio-agent-toolkit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

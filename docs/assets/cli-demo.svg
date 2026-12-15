@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="983" viewBox="0 0 980 983" font-family="DejaVu Sans Mono, monospace" font-size="15">
+<rect width="980" height="983" fill="#1e1f26"/>
+<rect width="980" height="34" fill="#2a2c36"/>
+<circle cx="20" cy="17" r="6" fill="#FF6B6B"/>
+<circle cx="42" cy="17" r="6" fill="#FFB86B"/>
+<circle cx="64" cy="17" r="6" fill="#7ED321"/>
+<text x="340.0" y="22" fill="#d6dbe5">aatk — local agent audio toolkit</text>
+<text x="26" y="71" fill="#7ED321">❯ </text>
+<text x="44.0" y="71" fill="#f5f7fa">aatk probe examples/samples/sine_2s.wav</text>
+<text x="26" y="94" fill="#8b93a7">{</text>
+<text x="26" y="117" fill="#d6dbe5">  </text>
+<text x="44.0" y="117" fill="#9ece6a">"ok"</text>
+<text x="80.0" y="117" fill="#8b93a7">:</text>
+<text x="89.0" y="117" fill="#d6dbe5"> true</text>
+<text x="134.0" y="117" fill="#8b93a7">,</text>
+<text x="26" y="140" fill="#d6dbe5">  </text>
+<text x="44.0" y="140" fill="#9ece6a">"codec"</text>
+<text x="107.0" y="140" fill="#8b93a7">:</text>
+<text x="116.0" y="140" fill="#d6dbe5"> </text>
+<text x="125.0" y="140" fill="#9ece6a">"pcm_s16le"</text>
+<text x="224.0" y="140" fill="#8b93a7">,</text>
+<text x="26" y="163" fill="#d6dbe5">  </text>
+<text x="44.0" y="163" fill="#9ece6a">"sample_rate"</text>
+<text x="161.0" y="163" fill="#8b93a7">:</text>
+<text x="170.0" y="163" fill="#d6dbe5"> </text>
+<text x="179.0" y="163" fill="#ffb86b">44100</text>
+<text x="224.0" y="163" fill="#8b93a7">,</text>
+<text x="26" y="186" fill="#d6dbe5">  </text>
+<text x="44.0" y="186" fill="#9ece6a">"duration_s"</text>
+<text x="152.0" y="186" fill="#8b93a7">:</text>
+<text x="161.0" y="186" fill="#d6dbe5"> </text>
+<text x="170.0" y="186" fill="#ffb86b">2.0</text>
+<text x="197.0" y="186" fill="#8b93a7">,</text>
+<text x="26" y="209" fill="#d6dbe5">  </text>
+<text x="44.0" y="209" fill="#9ece6a">"integrated_lufs"</text>
+<text x="197.0" y="209" fill="#8b93a7">:</text>
+<text x="206.0" y="209" fill="#d6dbe5"> </text>
+<text x="215.0" y="209" fill="#ffb86b">-26.2</text>
+<text x="260.0" y="209" fill="#8b93a7">,</text>
+<text x="26" y="232" fill="#d6dbe5">  </text>
+<text x="44.0" y="232" fill="#9ece6a">"max_dbfs"</text>
+<text x="134.0" y="232" fill="#8b93a7">:</text>
+<text x="143.0" y="232" fill="#d6dbe5"> </text>
+<text x="152.0" y="232" fill="#ffb86b">-22.5</text>
+<text x="26" y="255" fill="#8b93a7">}</text>
+<text x="26" y="278" fill="#d6dbe5"></text>
+<text x="26" y="301" fill="#7ED321">❯ </text>
+<text x="44.0" y="301" fill="#f5f7fa">aatk waveform examples/samples/sine_2s.wav --buckets 12</text>
+<text x="26" y="324" fill="#8b93a7">{</text>
+<text x="26" y="347" fill="#d6dbe5">  </text>
+<text x="44.0" y="347" fill="#9ece6a">"duration_s"</text>
+<text x="152.0" y="347" fill="#8b93a7">:</text>
+<text x="161.0" y="347" fill="#d6dbe5"> </text>
+<text x="170.0" y="347" fill="#ffb86b">2.0</text>
+<text x="197.0" y="347" fill="#8b93a7">,</text>
+<text x="26" y="370" fill="#d6dbe5">  </text>
+<text x="44.0" y="370" fill="#9ece6a">"buckets_n"</text>
+<text x="143.0" y="370" fill="#8b93a7">:</text>
+<text x="152.0" y="370" fill="#d6dbe5"> </text>
+<text x="161.0" y="370" fill="#ffb86b">12</text>
+<text x="179.0" y="370" fill="#8b93a7">,</text>
+<text x="26" y="393" fill="#d6dbe5">  </text>
+<text x="44.0" y="393" fill="#9ece6a">"peak_max"</text>
+<text x="134.0" y="393" fill="#8b93a7">:</text>
+<text x="143.0" y="393" fill="#d6dbe5"> </text>
+<text x="152.0" y="393" fill="#ffb86b">0.07498</text>
+<text x="215.0" y="393" fill="#8b93a7">,</text>
+<text x="26" y="416" fill="#d6dbe5">  </text>
+<text x="44.0" y="416" fill="#9ece6a">"peaks[:6]"</text>
+<text x="143.0" y="416" fill="#8b93a7">:</text>
+<text x="152.0" y="416" fill="#d6dbe5"> </text>
+<text x="161.0" y="416" fill="#8b93a7">[</text>
+<text x="170.0" y="416" fill="#ffb86b">0.07498</text>
+<text x="233.0" y="416" fill="#8b93a7">,</text>
+<text x="242.0" y="416" fill="#d6dbe5"> </text>
+<text x="251.0" y="416" fill="#ffb86b">0.07498</text>
+<text x="314.0" y="416" fill="#8b93a7">,</text>
+<text x="323.0" y="416" fill="#d6dbe5"> </text>
+<text x="332.0" y="416" fill="#ffb86b">0.07498</text>
+<text x="395.0" y="416" fill="#8b93a7">,</text>
+<text x="404.0" y="416" fill="#d6dbe5"> </text>
+<text x="413.0" y="416" fill="#ffb86b">0.07498</text>
+<text x="476.0" y="416" fill="#8b93a7">,</text>
+<text x="485.0" y="416" fill="#d6dbe5"> </text>
+<text x="494.0" y="416" fill="#ffb86b">0.07498</text>
+<text x="557.0" y="416" fill="#8b93a7">,</text>
+<text x="566.0" y="416" fill="#d6dbe5"> </text>
+<text x="575.0" y="416" fill="#ffb86b">0.07498</text>
+<text x="638.0" y="416" fill="#8b93a7">]</text>
+<text x="26" y="439" fill="#8b93a7">}</text>
+<text x="26" y="462" fill="#d6dbe5"></text>
+<text x="26" y="485" fill="#7ED321">❯ </text>
+<text x="44.0" y="485" fill="#f5f7fa">aatk trim mixed_6s.wav --start 1.0 --end 3.0</text>
+<text x="26" y="508" fill="#8b93a7">{</text>
+<text x="26" y="531" fill="#d6dbe5">  </text>
+<text x="44.0" y="531" fill="#9ece6a">"range"</text>
+<text x="107.0" y="531" fill="#8b93a7">:</text>
+<text x="116.0" y="531" fill="#d6dbe5"> </text>
+<text x="125.0" y="531" fill="#9ece6a">"1.0s - 3.0s"</text>
+<text x="242.0" y="531" fill="#8b93a7">,</text>
+<text x="26" y="554" fill="#d6dbe5">  </text>
+<text x="44.0" y="554" fill="#9ece6a">"output_duration_s"</text>
+<text x="215.0" y="554" fill="#8b93a7">:</text>
+<text x="224.0" y="554" fill="#d6dbe5"> </text>
+<text x="233.0" y="554" fill="#ffb86b">2.0</text>
+<text x="26" y="577" fill="#8b93a7">}</text>
+<text x="26" y="600" fill="#d6dbe5"></text>
+<text x="26" y="623" fill="#7ED321">❯ </text>
+<text x="44.0" y="623" fill="#f5f7fa">aatk normalize sine_2s.wav --target-lufs -16</text>
+<text x="26" y="646" fill="#8b93a7">{</text>
+<text x="26" y="669" fill="#d6dbe5">  </text>
+<text x="44.0" y="669" fill="#9ece6a">"before_lufs"</text>
+<text x="161.0" y="669" fill="#8b93a7">:</text>
+<text x="170.0" y="669" fill="#d6dbe5"> </text>
+<text x="179.0" y="669" fill="#ffb86b">-26.2</text>
+<text x="224.0" y="669" fill="#8b93a7">,</text>
+<text x="26" y="692" fill="#d6dbe5">  </text>
+<text x="44.0" y="692" fill="#9ece6a">"after_lufs"</text>
+<text x="152.0" y="692" fill="#8b93a7">:</text>
+<text x="161.0" y="692" fill="#d6dbe5"> </text>
+<text x="170.0" y="692" fill="#ffb86b">-16.0</text>
+<text x="215.0" y="692" fill="#8b93a7">,</text>
+<text x="26" y="715" fill="#d6dbe5">  </text>
+<text x="44.0" y="715" fill="#9ece6a">"target_lufs"</text>
+<text x="161.0" y="715" fill="#8b93a7">:</text>
+<text x="170.0" y="715" fill="#d6dbe5"> </text>
+<text x="179.0" y="715" fill="#ffb86b">-16.0</text>
+<text x="26" y="738" fill="#8b93a7">}</text>
+<text x="26" y="761" fill="#d6dbe5"></text>
+<text x="26" y="784" fill="#7ED321">❯ </text>
+<text x="44.0" y="784" fill="#f5f7fa">aatk split-silence mixed_6s.wav --threshold-db -40</text>
+<text x="26" y="807" fill="#8b93a7">{</text>
+<text x="26" y="830" fill="#d6dbe5">  </text>
+<text x="44.0" y="830" fill="#9ece6a">"duration_s"</text>
+<text x="152.0" y="830" fill="#8b93a7">:</text>
+<text x="161.0" y="830" fill="#d6dbe5"> </text>
+<text x="170.0" y="830" fill="#ffb86b">6.0</text>
+<text x="197.0" y="830" fill="#8b93a7">,</text>
+<text x="26" y="853" fill="#d6dbe5">  </text>
+<text x="44.0" y="853" fill="#9ece6a">"silence_gaps"</text>
+<text x="170.0" y="853" fill="#8b93a7">:</text>
+<text x="179.0" y="853" fill="#d6dbe5"> </text>
+<text x="188.0" y="853" fill="#ffb86b">1</text>
+<text x="197.0" y="853" fill="#8b93a7">,</text>
+<text x="26" y="876" fill="#d6dbe5">  </text>
+<text x="44.0" y="876" fill="#9ece6a">"segments"</text>
+<text x="134.0" y="876" fill="#8b93a7">:</text>
+<text x="143.0" y="876" fill="#d6dbe5"> </text>
+<text x="152.0" y="876" fill="#ffb86b">2</text>
+<text x="161.0" y="876" fill="#8b93a7">,</text>
+<text x="26" y="899" fill="#d6dbe5">  </text>
+<text x="44.0" y="899" fill="#9ece6a">"first_segment"</text>
+<text x="179.0" y="899" fill="#8b93a7">:</text>
+<text x="188.0" y="899" fill="#d6dbe5"> </text>
+<text x="197.0" y="899" fill="#9ece6a">"0.0s-2.0s"</text>
+<text x="26" y="922" fill="#8b93a7">}</text>
+<text x="26" y="945" fill="#d6dbe5"></text>
+</svg>

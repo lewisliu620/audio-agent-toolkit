@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated example samples (regenerate with examples/generate_examples.py)
+examples/samples/
+
+# Local runtime work dirs
+.aatk-work/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.mp4
+!docs/assets/*
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
